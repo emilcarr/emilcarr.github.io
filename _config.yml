@@ -18,16 +18,6 @@ plugins:
 # Theme and site specifics
 show_downloads: false
 list_posts: true
-social_icons:
-  - label: Instagram
-    url: "https://www.instagram.com/emil.carr/"
-    icon: fa-brands fa-instagram 
-  - label: LinkedIn
-    url: "https://www.instagram.com/emil.carr/"
-    icon: fa-brands fa-linkedin
-  - label: Email
-    url: "mailto:emilcarr.scot"
-    icon: fa-solid fa-envelope
 #google_analytics: #[tracking id]
 
 paginate: false

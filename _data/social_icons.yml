@@ -1,0 +1,11 @@
+list_title: Social Media Icons
+icons:
+  - label: Instagram
+    url: "https://www.instagram.com/emil.carr/"
+    icon: fa-brands fa-instagram 
+  - label: LinkedIn
+    url: "https://www.instagram.com/emil.carr/"
+    icon: fa-brands fa-linkedin
+  - label: Email
+    url: "mailto:emilcarr.scot"
+    icon: fa-light fa-envelope
