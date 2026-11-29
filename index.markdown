@@ -21,7 +21,7 @@ I’m currently on an academic break from full-time study, having completed Y2 B
 |2023-2024|Director (Voluntary) and Project Worker, [Dynamo Glasgow CIC](https://dynamocic.org)|
 |2022-2024|Project Worker, [Bikes for Refugees (Scotland) SCIO](https://bikesforrefugees.scot)|
 |2021-2022|Lead Cycle Mechanic, Free Wheel North|
-{: .nowrap-first} {% # prevent the first column from breaking on the hyphen %}
+{: .nowrap-first}
 
 Please contact me for my full CV.
 
@@ -32,7 +32,7 @@ You can contact me at [mail@emilcarr.scot](mailto:mail@emilcarr.scot).
 
 {% include socials.html %}
 
-{% if site.categories.portfolio %} {# only show heading when there's posts to display #}
+{% if site.categories.portfolio %}
 ## Portfolio
 
 {% include post_grid.html category="portfolio" %}
