@@ -40,3 +40,10 @@ header {
     filter: brightness(60%);
     margin: 0;
 }
+
+.nowrap-first {
+  td:first-child,
+  th:first-child {
+    white-space: nowrap;
+  }
+}
