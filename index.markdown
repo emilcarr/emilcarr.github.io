@@ -30,3 +30,7 @@ Please contact me for my full CV.
 You can contact me at [mail@emilcarr.scot](mailto:mail@emilcarr.scot).
 
 {% include socials.html %}
+
+## Portfolio
+
+{% include post_grid.html category="portfolio" %}

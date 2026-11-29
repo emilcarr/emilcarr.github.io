@@ -1,0 +1,14 @@
+{% assign grid_posts = site.categories[include.category] %}
+{% if grid_posts %}
+  {% if include.limit %}
+    {% assign grid_posts = grid_posts | slice: 0, include.limit %}
+  {% endif %}
+  <div class="post-grid">
+    {% for post in grid_posts %}
+      <a class="post-grid-item" href="{{ post.url | relative_url }}">
+        <img src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy">
+        <span>{{ post.title }}</span>
+      </a>
+    {% endfor %}
+  </div>
+{% endif %}
