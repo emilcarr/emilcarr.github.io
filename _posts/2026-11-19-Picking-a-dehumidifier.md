@@ -37,7 +37,7 @@ Humidity refers to the amount of evaporated water in the air - tiny droplets of 
 
 The amount of water the air can hold varies with temperature, so we measure it with *Relative Humidity* - the amount of water in the air as a percentage of the maximum it *could* hold at that temperature.
 
-This is different from *Absolute Humidity*, the weight of water per volume of air, typically measured in grams of water per cubic metre of dry air, or grams of water per kilogram of air. For our purposes, the volumetric g/m^3 is more useful.
+This is different from *Absolute Humidity*, typically measured by the unitless *Humidity Ratio* W, the mass of water per mass of dry air.
 
 The absolute humidity at 100% relative humidity (the saturation curve) is not linear with temperature. This can be seen in a psychrometric-diagram:
 
@@ -64,14 +64,16 @@ How hard your dehumidifier has to work, depends on how leaky your space is. If h
 This is typically measured in Air Changes per Hour, or ACH. A very draughty room, such as a garage or drying area, may have an ACH of 1-1.5, whereas an efficient, tightly sealed room should be lower than 0.6.
 
 ## Putting it all together
+This section is for the intellectually curious. TL;DR: Use the tool at the top of this page.
 
-Okay, with the theory out of the way we can start to calculate the extraction rate we need.
+Okay, with that theory out of the way we can start to calculate the extraction rate we need.
 You need to know
 - The volume of your room.
 - The airtightness of your room in numbers of ACH.
 - Your average outside humidity.
 - Your target humidity. The comfort range is 40%-60%.
-- Your average inside temperature.
+- Your average temperature. 
+- The atmospheric pressure, typically taken as 101.325kPa.
 
 
 Lets start with the easiest thing first:
@@ -86,40 +88,74 @@ $$
 ### Airtightness
 Here, some estimation is required. In my case, I’m dehumidifying a garage with a partition wall, so I went for an ACH of 1.0.
 
-This is used to calculate the volume of air we need to dehumidify, V prime:
+This is used to calculate the volume of air we need to dehumidify per day, V prime:
 {% raw %}
 $$
-    V^\prime = V \cdot \rm{ACH}.
+    V^\prime = 24 V \cdot \rm{ACH}.
 $$
 {% endraw %}
  
 ### Average outside humidity
+
 Your local meteorological office should have information on this. Where I live, in Glasgow, Scotland, the humidity is 80-90% pretty much year round.
 
 
-### Calculating the extraction rate needed
+### The Heavy Maths: Humidity Ratio from Psychrometric Diagram
 
-The volume of water to remove is found by looking at the psychrometric diagram. First, read the absolute humidity at your average outside relative humidity at your average internal temperature. Next, read the same for your target humidity. Subtract the two to get the mass of water per volume of air that we are trying to remove.
+The humidity ratio W should be taken at the two corresponding points on the psychrometric diagram.
 
-Next, multiply this by V prime from above to get the absolute mass of water:
+We need to convert this ratio to a mass of water per volume of air, so we can get back to the units we need to work with the volume of our room and the number of air changes.
+
+This is where the ideal gas law [todo - cite this] comes in:
 {% raw %}
 $$
-    m_{\rm{H_2O}} = \rm{AH}_{\rm{outside}} - \rm{AH}_{\rm{target}} \cdot V^\prime.
+    pV = mRT.
 $$
 {% endraw %}
 
-This gives us the mass, which still isn’t useful when comparing to product specifications, so next we need to divide it by the density of water ($\\rho$, 1,000 kg/m^3 or 1,000 g/L) [todo - cite this] to get this as a volume:
+This relationship only holds true if we're talking about a volume of one substance. But we actually have two: air and water. So we need to extend this to the *partial pressure* - defined as the pressure that would result if that substance alone occupied the same volume:
+{% raw %}
+$$
+    p = p_a + p_v,
+$$
+{% endraw %}
+where $p_a$ is the partial pressure of dry air, and $p_v$ is that of vapour. This is *Dalton's Law* [todo - cite this]. We will take advantage of this to find the partial pressure due to the water vapour, so that we can finally find its density and then its mass. Take p to be the atmospheric pressure, typically 101.325kPa.
 
+Noting that we have a fixed volume, combining these two we can say:
 {% raw %}
 $$
 \begin{align}
-    V_{\rm{H_2O}}   &= \frac{m_{\rm{H_2O}}}{\rho} \\
-                    &= \frac{m_{\rm{H_2O}}}{1,000}.
+    p_v V = m_v R_v T &\quad p_a V = m_a R_a T \\
+    \therefore \frac{p_a}{p_v} &= W \frac{R_a}{R_V}, \\
+    p_a = p - p_v &\to \frac{p_v}{p - p_v} = W\frac{R_v}{R_a}, \\
+    p_v &= \frac{pW}{\frac{R_a}{R_v} + W}.
 \end{align}
 $$
 {% endraw %}
+Finally, we can use this vapour pressure and the specific form of the ideal gas law $p=\rho RT$ (as density $\rho=\tfrac{m}{V}$) to get the density of water vapour in the air, and then the mass:
+{% raw %}
+$$
+    \rho_v = \frac{p_v}{R_vT}, \quad m_{\rm{H2O}} = \rho_v V.
+$$ 
+{% endraw %}
 
-Finally, multiply this by 24 to get the dehumidification extraction rate in litres per day.
+Note: Take $R_v$ to be 461.5 J/kgK [cite] and $R_a$ to be 287 J/kgK [cite], $\tfrac{R_a}{R_v} = 0.622$. This simplifies some algebra.
+
+As we're looking at a change in mass between two points on the diagram we can state this as:
+{% raw %}
+$$
+    \Delta m_{\rm{H2O}} = V(\rho_{v1} - \rho_{v2})
+$$
+{% endraw %}
+
+That gives us the mass of the water, we want its liquid volume, so one final step using $\rho_{\rm{H2O}}$=1000kg/m^3:
+{% raw %}
+$$
+    V_{\rm{H2O}} = \rho_{\rm{H2O}}\Delta m_{\rm{H2O}}.
+$$
+{% endraw %} 
+
+Crap, I've studied thermodynamics and that was a lot just to pick a dehumidifier. I've written a tool to do all of this for you embedded at the top of this blog post [todo].
 
 ## Plumbing for continuous drainage
 
