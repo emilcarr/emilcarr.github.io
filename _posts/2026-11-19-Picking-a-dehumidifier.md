@@ -29,6 +29,10 @@ So why pick a dessicant dehumidifer if they are so much less efficient?
 
 If the space you want to dehumidify regularly dips below 20&deg;C, then a compressor dehumidifer will be ineffective. See, the relationship between Absolute and Relative humidity is not linear, and as the cold-side has to be kept above 0&deg;C to keep the water from freezing, it’s not possible to create a big enough difference in temperature to encourage condensation.
 
+### Peltier Dehumidifiers
+
+If you're looking at especially small dehumidifiers, say below 1L/day, you might also come across peltiers. These work on the same principle of compressor dehumidifiers, by cooling then re-warming air, however they use a solid state device known as a peltier, rather than a refrigeration cycle. I will not dedicate much more thought to these, other than saying that anecdotally these don't appear to be well designed due to their cost-cutting nature in a small format. One unit I came across mid-way through writing this article does not effectively recirculate the cooled air back to the hot side of the peltier element, and the result is very slow dehumidification.
+
 ## Relative and Absolute Humidity
 
 It’s worth asking ourselves what we’re actually doing when we’re dehumidifying the air.
