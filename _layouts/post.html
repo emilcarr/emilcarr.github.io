@@ -7,9 +7,9 @@ layout: default
 
   <p class="post-meta">
   <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d %H:%M:%S %Z" }}</time>
-    {% if page.written %}
-, <small>Written <time datetime="{{ page.written | date_to_xmlschema }}">{{ page.written | date: "%Y-%m-%d %H:%M:%S %Z" }}</time></small>
-    {% endif %}
+    {-% if page.written %=}
+    , <small>Written <time datetime="{{ page.written | date_to_xmlschema }}">{{ page.written | date: "%Y-%m-%d %H:%M:%S %Z" }}</time></small>
+    {-% endif %-}
   </p>
 
   {{ content }}
