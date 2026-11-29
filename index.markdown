@@ -21,6 +21,7 @@ I’m currently on an academic break from full-time study, having completed Y2 B
 |2023-2024|Director (Voluntary) and Project Worker, [Dynamo Glasgow CIC](https://dynamocic.org)|
 |2022-2024|Project Worker, [Bikes for Refugees (Scotland) SCIO](https://bikesforrefugees.scot)|
 |2021-2022|Lead Cycle Mechanic, Free Wheel North|
+{: .nowrap-first} {# prevent the first column from breaking on the hyphen #}
 
 Please contact me for my full CV.
 
