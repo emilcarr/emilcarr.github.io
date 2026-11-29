@@ -5,8 +5,9 @@ title: "Picking a Dehumidifier"
 byline: "Making sense of the marketing."
 by: “Emil Carr-Ross”
 date: 2026-11-19 21:18:00 +0000
+written: 2026-11-20
 categories: posts
-hidden: true
+hidden: false
 ---
 
 {% include mathjax.html %}
