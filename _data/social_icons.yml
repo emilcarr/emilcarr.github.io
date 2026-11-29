@@ -9,3 +9,6 @@ icons:
   - label: Email
     url: "mailto:emilcarr.scot"
     icon: fa-light fa-envelope
+  - label: GitHub
+    url: "https://github.com/emilcarr"
+    icon: fa-brands fa-github 
