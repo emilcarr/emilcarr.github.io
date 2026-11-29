@@ -2,25 +2,31 @@
 layout: default
 ---
 
-## What I Do
+I’m a metalworker and student of Product Design Engineering. Cycle mechanic in recovery. I enjoy employing traditional techniques and joining up interdisciplinary skills to combat modern problems, while keeping artisan skills alive.
 
-I’m a student of Product Design Engineering and passionate about good design. I enjoy employing traditional techniques to combat modern problems, while keeping artisan skills alive.
 
-When I'm not studying, making, or fixing bikes, I'm probably riding bikes. I love going on long rides on a Sunday  around Glasgow and occasionally venture out into the Highlands and Trossachs. I rode my [my first ultra event in 2023](/poosts/2023/10/13/lesperit-de-girona.html), followed by the Highland Trail 550 in 2024, and continue to ride Audaxes, with a few yearly fixtures on my calendar.
+I’m the Owner of [The Swarf Factory Limited](https://theswarffactory.studio), a space for interdisciplinary artists and makers in Glasgow.
 
-![The finish line at St Grau. Credit: Tom Hardie via bikepacking.com](https://bikepacking.com/wp-content/uploads/2023/09/emil-lesperit-girona-2023_5.jpg){:.hero}
+![The finish line at St Grau on my 2023 experience of L’esperit de Girona. Credit: Tom Hardie via bikepacking.com](https://bikepacking.com/wp-content/uploads/2023/09/emil-lesperit-girona-2023_5.jpg){:.hero}
 
-I like taking pictures of my bike rides, of my friends, and of interesting architecture. Usually shooting on 35mm film, you can find some of the pictures I've taken on this site.
 
-## Where I Work
+## Work
 
-I’m currently a full-time student, studying Product Design Engineering at the Glasgow School of Art and the University of Glasgow.
+I’m currently on an academic break from full-time study, having completed Y2 BEng [Product Design Engineering at the Glasgow School of Art](https://www.gsa.ac.uk/postgraduate-degrees/product-design-engineering) at the Glasgow School of Art and the University of Glasgow.
 
-I previously worked part-time as a Project Worker for [Bikes for Refugees Scotland](https://bikesforrefugees.scot). I have also been involved in a number of non-profit cycling organisations.
+|||
+|-|-|
+|2026-Present|Owner, [The Swarf Factory Limited](https://theswarffactory.studio)|
+|2025|Student Engineer, [Fraunhofer UK Research Limited](https://www.fraunhofer.co.uk/)|
+|2023-2024|Director (Voluntary) and Project Worker, [Dynamo Glasgow CIC](https://dynamocic.org)|
+|2022-2024|Project Worker, [Bikes for Refugees (Scotland) SCIO](https://bikesforrefugees.scot)|
+|2021-2022|Lead Cycle Mechanic, Free Wheel North|
+
+Please contact me for my full CV.
 
 
 ## Contact
 
-You can contact me at [mail@emilcarr.scot](mailto:mail@emilcarr.scot) or on any of my socials linked below.
+You can contact me at [mail@emilcarr.scot](mailto:mail@emilcarr.scot).
 
 {% include socials.html %}
