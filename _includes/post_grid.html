@@ -1,14 +1,24 @@
-{% assign grid_posts = site.categories[include.category] %}
+{% if include.collection %}
+  {% assign grid_posts = site[include.collection] | sort: "priority" %}
+{% else %}
+  {% assign grid_posts = site.categories[include.category] %}
+{% endif %}
+
 {% if grid_posts %}
   {% if include.limit %}
     {% assign grid_posts = grid_posts | slice: 0, include.limit %}
   {% endif %}
   <div class="post-grid">
     {% for post in grid_posts %}{% unless post.hidden %}
-      <a class="post-grid-item" href="{{ post.url | relative_url }}">
+      {% if post.link %}
+        {% assign href = post.link %}
+      {% else %}
+        {% assign href = post.url | relative_url %}
+      {% endif %}
+      <a class="post-grid-item" href="{{ href }}">
         <img src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy">
-        <span>{{ post.title }}</span>
+        <span>{{ post.title }}{% if post.price %}<small>{{ post.price }}</small>{% endif %}</span>
       </a>
-    {% endfor %}
+    {% endunless %}{% endfor %}
   </div>
 {% endif %}

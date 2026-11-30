@@ -23,6 +23,11 @@ list_posts: true
 paginate: false
 date_format: '%Y-%m-%d'
 
+collections:
+  wishlist:
+    output: false
+    sort_by: priority
+
 github:
   is_project_page: false
   is_user_page: true
