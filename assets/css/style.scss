@@ -18,6 +18,32 @@ header {
         list-style: none;
         padding: 0;
     }
+    
+    .navigation {
+
+    display: flex;
+    flex-direction: row;
+
+    list-style-type: none;
+
+    padding: 0;
+
+    li {
+        display: inline;
+        text-align: center;
+        flex-grow: 1;
+
+        padding: 0.5em;
+    }
+
+    li:first-child {
+        border-left: none;
+    }
+
+    .active {
+       font-weight: bold;
+    }
+}
 }
 
 .socials {

@@ -1,5 +1,7 @@
 ---
 layout: default
+title: Emil Carr-Ross
+nav_title: About
 ---
 
 I’m a metalworker and student of Product Design Engineering. Cycle mechanic in recovery. I enjoy employing traditional techniques and joining up interdisciplinary skills to combat modern problems, while keeping artisan skills alive.
