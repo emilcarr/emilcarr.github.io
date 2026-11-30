@@ -1,13 +1,13 @@
 {% if site.paginate %}
-    {% assign posts = paginator.posts %}   
+    {% assign posts = paginator.posts | where_exp: "post", "post.hidden != true"  %}   
 {% else %}     
-    {% assign posts = site.posts %}   
+    {% assign posts = site.posts | where_exp: "post", "post.hidden != true"  %}   
 {% endif %}
 <ul class="post-list">
-    {%- for post in posts -%}{% unless post.hidden %}
+    {%- for post in posts -%}
     <li>
         <span class="post-meta">{{ post.date | date: site.date_format }}</span>
         <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
     </li>
-    {% endunless %}{%- endfor -%}
+    {%- endfor -%}
 </ul>
