@@ -4,8 +4,6 @@
   {% assign grid_posts = site.categories[include.category] | where_exp: "post", "post.hidden != true" %}
 {% endif %}
 
-| where_exp: "item", "item.purchased != true"
-
 {% if grid_posts %}
   {% if include.limit %}
     {% assign grid_posts = grid_posts | slice: 0, include.limit %}
