@@ -4,6 +4,7 @@
     {% assign posts = site.posts | where_exp: "post", "post.hidden != true"  %}   
 {% endif %}
 <ul class="post-list">
+    {% if include.heading %}<li><b>{{ include.heading }}</b></li>{% endif %}
     {%- for post in posts -%}
     <li>
         <span class="post-meta">{{ post.date | date: site.date_format }}</span>
