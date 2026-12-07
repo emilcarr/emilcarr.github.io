@@ -1,5 +1,5 @@
 {% if include.collection %}
-  {% assign grid_posts = site[include.collection] | where_exp: "item", "item.purchased != true" | sort: "priority" %}
+  {% assign grid_posts = site[include.collection] | where_exp: "item", "item.purchased != true" | sort: "priority" | reverse %}
 {% else %}
   {% assign grid_posts = site.categories[include.category] | where_exp: "post", "post.hidden != true" %}
 {% endif %}
@@ -17,7 +17,17 @@
       {% endif %}
       <a class="post-grid-item" href="{{ href }}">
         <img src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy">
-        <span>{{ post.title }}{% if post.price %}<small>{{ post.price }}</small>{% endif %}</span>
+        <span>
+          {{ post.title }}
+          {% if post.price %}
+            <small>{{ post.price }}</small>
+          {% endif %}
+          {% if post.priority > 0 %}
+            <small role="img" aria-label="Priority {{ post.priority }} stars">
+              {% for i in (1..post.priority) %}★{% endfor %}
+            </small>
+          {% endif %} 
+        </span>
       </a>
     {% endfor %}
   </div>
