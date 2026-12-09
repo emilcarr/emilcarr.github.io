@@ -14,7 +14,7 @@ I’m the Owner of [The Swarf Factory Limited](https://theswarffactory.studio), 
 
 ## Work
 
-I’m currently on an academic break from full-time study, having completed Y2 BEng [Product Design Engineering at the Glasgow School of Art](https://www.gsa.ac.uk/postgraduate-degrees/product-design-engineering) at the Glasgow School of Art and the University of Glasgow.
+I’m currently on an academic break from full-time study, having completed Y2 BEng [Product Design Engineering at the Glasgow School of Art](https://www.gsa.ac.uk/postgraduate-degrees/product-design-engineering) and the University of Glasgow.
 
 |||
 |-|-|
