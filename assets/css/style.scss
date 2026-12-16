@@ -6,7 +6,7 @@
 
 @import "post_grid";
 
-.wrapper>header {
+header {
     h1 {
         white-space: nowrap;
         text-align: center;
@@ -74,17 +74,14 @@
   }
 }
 
-.article>header {
+.article_header {
+  display: flow-root;
   h1 {
     margin-bottom: 1em;
   }
-  .post-meta {
+  .article_meta {
     float: right;
-    
-    ::after { // prevent wrapping into post body
-      content: "";
-      display: block;
-      clear: both;
-    }
+    margin: 0;
+    white-space: nowrap;
   }
 }

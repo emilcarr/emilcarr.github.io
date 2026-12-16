@@ -3,16 +3,16 @@ layout: default
 ---
 
 <article>
-  <header>
+  <div class="article_header">
     <h1>{{ page.title }}</h1>
-    <p class="post-meta">
+    <p class="article_meta">
       {%- if post.byline -%}<p class="byline">{{ post.byline }}</p>{%- endif -%}
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: site.date_format }}</time>
       {%- if page.written -%}
       , <small>Written <time datetime="{{ page.written | date_to_xmlschema }}">{{ page.written | date: site.date_format }}</time></small>
       {%- endif -%}
     </p>
-  </header>
+  </div>
 
   {{ content }}
 </article>
