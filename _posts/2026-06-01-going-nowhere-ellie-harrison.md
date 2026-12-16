@@ -1,12 +1,11 @@
 ---
 
 layout: post
-title: "Going Nowhere Very Slowly" for Ellie Harrison
+title: '"Going Nowhere Very Slowly" for Ellie Harrison'
 date: 2026-06-01
 written: 2026-12-16
 categories: portfolio
 thumbnail: /media/2026/06/IMG_1961_small.JPG
-
 ---
 
 ### Processes

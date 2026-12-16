@@ -5,7 +5,7 @@ title: Glasses Repair
 date: 2026-05-12
 written: 2026-12-16
 categories: portfolio
-thumbnail: /media/2026/06/IMG_5670_small.JPG
+thumbnail: /media/2026/05/IMG_5670_small.JPG
 ---
 
 ### Processes
