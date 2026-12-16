@@ -40,8 +40,8 @@ This project brought together and developed several of my skills, and saw my 194
 ![alt](/media/2026/06/IMG_1965.JPG)
 ![alt](/media/2026/06/IMG_1969.JPG)
 ![alt](/media/2026/06/IMG_1976.JPG)
-![A group of public enjoying the installation during a guided tour](/media/2026/06/20260603204528_Dan Mosley.jpeg)
-![A pair enjoying the installation with espressions of joy](/media/2026/06/20260603.036.Chris.Scott.IMG_2419.jpeg)
+![A group of public enjoying the installation during a guided tour. Photography: Dan Mosley.](/media/2026/06/20260603204528_Dan Mosley.jpeg)
+![A pair enjoying the installation with espressions of joy. Photography: Chris Scott.](/media/2026/06/20260603.036.Chris.Scott.IMG_2419.jpeg)
 
 ## Process
 
@@ -53,5 +53,8 @@ This project brought together and developed several of my skills, and saw my 194
 ### Installation
 
 ![Emil up a ladder hanging a small projection screen. Credit: Chris Scott](/media/2026/06/20260530.071.Chris.Scott.IMG_9054.jpeg)
-![Emil taping a cable down to the ground](/media/2026/06/20260601.Karen.P._DSC5154.jpeg)
-![Emil and Ellie working on the installation](/media/2026/06/20260604.130.Chris.Scott.IMG_4740.jpeg)
+![Emil taping a cable down to the ground. Photography: Karen P.](/media/2026/06/20260601.Karen.P._DSC5154.jpeg)
+![Emil and Ellie working on the installation. Photography: Chris Scott](/media/2026/06/20260604.130.Chris.Scott.IMG_4740.jpeg)
+
+
+{% include copyright.html year="2026" publisher="Emil Carr-Ross" %}. Not to be copied by AI.
