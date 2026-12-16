@@ -4,11 +4,12 @@ layout: default
 
 <article>
   <h1>{{ page.title }}</h1>
+  {%- if post.byline -%}<p>{{ post.byline }}</p>{%- endif -%}
 
   <p class="post-meta">
-  <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d %H:%M:%S %z" }}</time>
+  <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: site.date_format }}</time>
     {%- if page.written -%}
-    , <small>Written <time datetime="{{ page.written | date_to_xmlschema }}">{{ page.written | date: "%Y-%m-%d %H:%M:%S %z" }}</time></small>
+    , <small>Written <time datetime="{{ page.written | date_to_xmlschema }}">{{ page.written | date: site.date_format }}</time></small>
     {%- endif -%}
   </p>
 
