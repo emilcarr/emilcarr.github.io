@@ -1,13 +1,12 @@
 ---
 
 layout: post
-title: Pedal Projector for Ellie Harrison
+title: "Going Nowhere Very Slowly" for Ellie Harrison
 date: 2026-06-01
 written: 2026-12-16
 categories: portfolio
 thumbnail: /media/2026/06/IMG_1961_small.JPG
 
-hidden: true
 ---
 
 ### Processes
@@ -17,7 +16,7 @@ Brazing; CAD Modelling; FFM 3D printing; Metalwork machining.
 
 [Ellie Harrison](https://ellie.hrrsn.com) is a 2025 Sculpture and Environmental Art graduate from The Glasgow School of Art.
 
-She approached me in January 2026 for fabrication work on Version 2 of her Pedal Projector, for display at the 2026 [Hidden Doors](https://hiddendoorarts.org/) festival at the Paper Factory in June.
+She approached me in January 2026 for fabrication work on her interactive installation *going nowhere, very slowly*, at the 2026 [Hidden Doors](https://hiddendoorarts.org/) festival.
 
 The bicycle frame was modified: a projection tube was installed through the bicycle's headtube and the headset brazed solid; a bottom-bracket shell was installed through the down-tube to carry a countershaft taking the bicycle chain-drive to the projector's belt-drive; mounting points were silver brazed at various points to carry the projector and idler pulley brackets for the Super 8 film loop.
 
