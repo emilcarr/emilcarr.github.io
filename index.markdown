@@ -34,7 +34,8 @@ You can contact me at [mail@emilcarr.scot](mailto:mail@emilcarr.scot).
 
 {% include socials.html %}
 
-{% if site.categories.portfolio %}
+{% assign portfolio_posts = site.categories.portfolio | where_exp: "post", "post.hidden != true" %}
+{% if portfolio_posts.size > 0 %}
 ## Portfolio
 
 {% include post_grid.html category="portfolio" %}
