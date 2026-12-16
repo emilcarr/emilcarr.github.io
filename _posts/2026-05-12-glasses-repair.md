@@ -29,3 +29,5 @@ I now carry something which represents a part of me everywhere I go: a visible m
 ![The clip-on frame, with lenses now reinserted, overtop a paper towel.](/media/2026/05/IMG_5667.jpg)
 ![The clip-ons installed onto the glasses.](/media/2026/05/IMG_5668.jpg)
 ![Emil wearing the glasses and clip-ons infront of a pebbledash wall with warning signs for her oxy-fuel gasses](/media/2026/05/IMG_5670.jpg)
+
+{% include copyright.html %}

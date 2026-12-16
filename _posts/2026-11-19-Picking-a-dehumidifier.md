@@ -177,3 +177,4 @@ The dehumidifier I picked, the EcoAir DD2, has a fitting for an 11mm drain hose.
 
 If your dehumidifier is to be positioned near an existing sink or drain, this makes matters much easier. Simply install a washing machine drain fitting onto your sink trap and push the dehumidifier’s drain hose into or onto the barb.
 
+{% include copyright.html %}

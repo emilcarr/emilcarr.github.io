@@ -25,3 +25,5 @@ The replacement collar is a little wider than the original, however there is eno
 ![3/4 view, the replacement collar installed on the headstock.](/media/2026/03/IMG_5827 2026-07-29 17_24_42.jpeg)
 ![Front view, the replacement collar installed on the headstock.](/media/2026/03/BBA791C4-1A9E-434A-8622-23AB63CBA50B.jpeg)
 ![Duncan's Bridgeport CNC milling machine](/media/2026/03/IMG_4482.jpeg)
+
+{% include copyright.html %}
