@@ -57,4 +57,4 @@ This project brought together and developed several of my skills, and saw my 194
 ![Emil and Ellie working on the installation. Photography: Chris Scott](/media/2026/06/20260604.130.Chris.Scott.IMG_4740.jpeg)
 
 
-{% include copyright.html year="2026" publisher="Emil Carr-Ross" %}. Not to be copied by AI.
+{% include copyright.html %}

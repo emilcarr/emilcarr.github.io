@@ -1,1 +1,20 @@
-<p>Copyright © {{ include.year }} {{ include.publisher }}</p>
+{% if include.year %}
+  {% assign year = include.year %}
+{% else %}
+  {% assign year = page.date | default: site.time | date: "%Y" %}
+{% endif %}
+{% assign publisher = include.publisher | default: page.by | default: site.title %}
+{% assign notice = include.notice | default: "All rights reserved. Use of this content to train or prompt AI systems is not permitted." %}
+
+<small>Copyright © {{ year  }} {{ publisher }}. {{ notice }}</small>
+
+{% capture ld_notice %}© {{ year }} {{ publisher }}. {{ notice }}{% endcapture %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "copyrightHolder": { "@type": "Person", "name": {{ publisher | jsonify }} },
+  "copyrightYear": {{ year | jsonify }},
+  "copyrightNotice": {{ ld_notice | jsonify }}
+}
+</script>
