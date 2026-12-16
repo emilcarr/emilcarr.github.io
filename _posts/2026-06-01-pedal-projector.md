@@ -23,23 +23,39 @@ The bicycle frame was modified: a projection tube was installed through the bicy
 
 This project brought together and developed several of my skills, and saw my 1946 Myford ML7 lathe brought back to life in order to complete it.
 
+### Highlights
+
+Both Myself and Ellie's favourite part is the bent brass sheet-metal brackets supporting an idler pulley for the Super-8 film loop. Manual prototyping was an essential part of the process, however after struggling with the compound bends a simple CAD model helped create a design which worked first time.
+
+I'm extremely happy with the aesthetic of the brass fillet brazed joints and how they compliment the mechanical components of the projector.
+
+### Lessons
+
+I pushed Ellie to use so-called 'Industry Standard' parts and towards using a bottom bracket shell alongside a typical Shimano road bottom bracket to support the countershaft, however this was a mistake as a 24mm shaft is rarely used outside the cycling industry and we couldn't salvage one long enough from a crankset. Thankfully, we were able to get the lathe working and turn a shaft to size.
+
+The LED lamp got extremely hot when used with its included battery pack. We replaced this with a constant-current mains LED driver and installed a small heatsink bonded with RTV silicone. As we were concerned about heat, we erred to the side of lower current, however the switch to constant current meant less 'waste' voltage was being dropped across the LED and it ran significantly cooler. This was unfortunate as the projected image was difficult to see at the installation.
+
+### Planned changes
+
+Upgrade the LED driver to increase the image brightness; Harden the projector's mechanical components to prevent damage from public interaction; Design projection optics to sit directly within the projection tube.
+
 ## Finished Product
-![alt](/media/2026/06/DSC_0065.JPG)
-![alt](/media/2026/06/IMG_1847.JPG)
-![alt](/media/2026/06/IMG_1856.JPG)
-![alt](/media/2026/06/IMG_1883.JPG)
-![alt](/media/2026/06/IMG_1885.JPG)
-![alt](/media/2026/06/IMG_1886.JPG)
-![alt](/media/2026/06/IMG_1888.JPG)
-![alt](/media/2026/06/IMG_1889.JPG)
-![alt](/media/2026/06/IMG_1918.JPG)
-![alt](/media/2026/06/IMG_1927.JPG)
-![alt](/media/2026/06/IMG_1945.JPG)
-![alt](/media/2026/06/IMG_1947.JPG)
-![alt](/media/2026/06/IMG_1960.JPG)
-![alt](/media/2026/06/IMG_1965.JPG)
-![alt](/media/2026/06/IMG_1969.JPG)
-![alt](/media/2026/06/IMG_1976.JPG)
+![](/media/2026/06/DSC_0065.JPG)
+![](/media/2026/06/IMG_1847.JPG)
+![](/media/2026/06/IMG_1856.JPG)
+![](/media/2026/06/IMG_1883.JPG)
+![](/media/2026/06/IMG_1885.JPG)
+![](/media/2026/06/IMG_1886.JPG)
+![](/media/2026/06/IMG_1888.JPG)
+![](/media/2026/06/IMG_1889.JPG)
+![](/media/2026/06/IMG_1918.JPG)
+![](/media/2026/06/IMG_1927.JPG)
+![](/media/2026/06/IMG_1945.JPG)
+![](/media/2026/06/IMG_1947.JPG)
+![](/media/2026/06/IMG_1960.JPG)
+![](/media/2026/06/IMG_1965.JPG)
+![](/media/2026/06/IMG_1969.JPG)
+![](/media/2026/06/IMG_1976.JPG)
 ![A group of public enjoying the installation during a guided tour. Photography: Dan Mosley.](/media/2026/06/20260603204528_Dan Mosley.jpeg)
 ![A pair enjoying the installation with espressions of joy. Photography: Chris Scott.](/media/2026/06/20260603.036.Chris.Scott.IMG_2419.jpeg)
 
