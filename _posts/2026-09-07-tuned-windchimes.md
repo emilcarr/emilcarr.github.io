@@ -25,12 +25,14 @@ We first determined the base frequency of the un-tuned chimes using a guitar tun
 A4 has been standardised in the west at 440Hz, or 440 cycles per second of high and low pressure air, or 'wiggles' entering your ears
 
 In the equal-temperament system, the system usually used now, the relationship between notes is well-defined:
+
 $$
 f(n) = f_0 \cdot 2^{\frac{n}{12}},
 $$
-where $n$ is the number of semitones up (or down, if given as a negative number) from the well-defined base frequency $f_0$.
 
-As we know A8 is four octaves up from A4, we can find its frequency $f=440\cdot 2^4=7040\rm{Hz}$.
+where $$n$$ is the number of semitones up (or down, if given as a negative number) from the well-defined base frequency $$f_0$$.
+
+As we know A8 is four octaves up from A4, we can find its frequency $$f=440\cdot 2^4=7040\rm{Hz}$$.
 
 We decided that a major scale would sound most pleasing, and picked five intervals: 1st, major 3rd, perfect 5th, major 7th, and the octave; or in semitones: 0, 4, 7, 11, and 12.
 
@@ -45,20 +47,23 @@ Visualise what would happen in a half- or a full-wavelength to understand why th
 The reflected half and full waves destructively interfere, or cancel each other out, while a quarter wavelength constructively interferes, or amplifies the motion.
 
 Recall from high-school physics:
+
 $$
 v=f\lambda,
 $$
-where $v$ is the velocity - or the speed of sound in that medium - of the wave, $f$ is the frequency and $\lambda$ is the wavelength. 
+
+where $$v$$ is the velocity - or the speed of sound in that medium - of the wave, $$f$$ is the frequency and $$\lambda$$ is the wavelength. 
 
 Note, I near perfectly regurgitated this formula from my National 5 physics, but took a little dimensional analysis to refresh myself and connect the units of frequency, velocity and wavelength:
+
 $$
 \rm{\frac{length}{time} = \frac{\cancel{wiggles}}{time}\cdot\frac{length}{\cancel{wiggles}}}.
 $$
 
 
-Taking $v=6320\rm{ms^{-1}}$ in aluminium, we computed:
+Taking $$v=6320\rm{ms^{-1}}$$ in aluminium, we computed:
 
-|$f$(Hz)|$\lambda$(m)|$\frac{1}{4}\lambda$(m)|
+|$$f$$(Hz)|$$\lambda$$(m)|$$\frac{1}{4}\lambda$$(m)|
 |-|-|-|
 |7040|0.898|0.224|
 |8870|0.713|0.178|
