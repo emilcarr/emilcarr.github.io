@@ -18,7 +18,7 @@ In attempting to rebuild the headstock, I found that the headstock locking colla
 
 The part needed replaced, so I designed a replacement which improved on the original. I designed a replacement collar with a split collar locking screw design, similar to that of Super 7.
 
-I spoke to several machinists before I found someone willing to manufacture this part. Thank you do Duncan from CRK Precision Engineering, who thread-milled the part on his 1970s Bridgeport CNC.
+I spoke to several machinists before I found someone willing to manufacture this part. Thank you to Duncan from CRK Precision Engineering, who thread-milled the part on his 1970s Bridgeport CNC.
 
 The replacement collar is a little wider than the original, however there is enough margin to remove the difference from the 25T drive gear by mounting it in your now-repaired lathe and facing it.
 
